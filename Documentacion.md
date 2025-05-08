@@ -29,10 +29,11 @@ XXXX
 
 ### 2.2 Arquitetura do Código
 
-culinary/
-├── main.py            # Ponto de entrada (inicialização)
-├── api.py             # Lógica da API 
-├── models.py          # Modelos com Pydantic
+> culinary/
+> ├── main.py            # Ponto de entrada (inicialização)
+> ├── api.py             # Lógica da API 
+> ├── models.py          # Modelos com Pydantic
+
 
 ---
 
