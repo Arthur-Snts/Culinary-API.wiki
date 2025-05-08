@@ -29,14 +29,10 @@ XXXX
 
 ### 2.2 Arquitetura do Código
 
-tetris/
+culinary/
 ├── main.py # Ponto de entrada (inicialização)
 ├── api.py # Lógica da API
 └── models.py # Modelos com Pydantic
-
-markdown
-Copiar
-Editar
 
 ---
 
