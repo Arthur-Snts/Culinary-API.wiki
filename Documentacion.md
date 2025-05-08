@@ -32,7 +32,7 @@ XXXX
 ```culinary/
 ├── main.py            # Ponto de entrada (inicialização)
 ├── api.py             # Lógica da API 
-├── models.py          # Modelos com Pydantic```
+├── models.py          # Modelos com Pydantic´´´
 
 
 ---
