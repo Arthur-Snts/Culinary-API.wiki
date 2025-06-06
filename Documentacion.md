@@ -1,5 +1,6 @@
-# Documentação do Projeto: Projeto Culinary
-
+# Documentação do Projeto: Culinary-API
+**IFRN – Campus Caicó**  
+**Alunos:** Arthur Alves dos Santos e Artur Dantas de Medeiros
 ---
 
 ## 1. Visão Geral
@@ -9,6 +10,7 @@
 - FastAPI
 - Uvicorn
 - Pydantic
+- SqlAlchemy
 
 **Descrição:** Implementação de uma API voltada à publicação e interação com receitas culinárias..  
 **Objetivo:** Criar uma plataforma colaborativa onde usuários possam descobrir, publicar, avaliar e comentar receitas culinárias de forma simples e prática.
@@ -29,10 +31,9 @@ Uma API para publicação de receitas culinárias para facilitar o dia a dia de 
 
 ### 2.2 Arquitetura do Código
 
-```culinary/
-├── main.py            # Ponto de entrada (inicialização)
-├── api.py             # Lógica da API 
-├── models.py          # Modelos com Pydantic
+```Culinary-API/
+├── main.py            # Lógica da API e Inicialização
+├── models.py          # Modelos com Pydantic/SQLALCHEMY
 ```
 
 ---
